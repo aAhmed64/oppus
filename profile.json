@@ -1,0 +1,83 @@
+{
+  "about_me": {
+    "name": "Ahmed Mahmoud",
+    "country": "Egypt",
+    "university": "Ain Shams University",
+    "major": "Computer Science",
+    "year_of_study": "1st year",
+    "skills": [
+      "Python",
+      "C++",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Science",
+      "Computer Vision",
+      "PyTorch",
+      "OpenCV",
+      "YOLOv8",
+      "Tesseract OCR",
+      "Flask",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Three.js",
+      "ESP32",
+      "IoT",
+      "LLMs",
+      "Git",
+      "Ren'Py",
+      "Game Development"
+    ],
+    "interests": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Computer Science",
+      "Software Engineering",
+      "Computer Vision",
+      "Data Science",
+      "Scientific Research",
+      "IoT",
+      "Robotics",
+      "Entrepreneurship",
+      "Hackathons",
+      "Math Competitions",
+      "Technology Competitions",
+      "Space Technology"
+    ],
+    "goals": [
+      "Build a strong technical portfolio",
+      "Gain real-world experience through internships and research",
+      "Participate in and win national and international competitions",
+      "Find AI, Computer Science, and scientific research opportunities",
+      "Build impactful technology projects",
+      "Develop connections with researchers, universities, engineers, and technology companies",
+      "Find international opportunities and exchange programs",
+      "Build a strong profile for future internships, scholarships, research opportunities, and career opportunities",
+      "Eventually build a career in AI, software engineering, or related technology fields"
+    ],
+    "constraints": [
+      "Prefer free or fully funded opportunities",
+      "Paid opportunities should provide clear value relative to their cost",
+      "International opportunities must be realistically accessible to an Egyptian university student",
+      "Travel opportunities are generally more practical during university breaks",
+      "Limited time, so prioritize opportunities with meaningful benefits relative to their time commitment",
+      "Prefer hands-on experience, research, projects, competitions, and mentorship over certificates",
+      "Prefer opportunities from recognized universities, companies, research institutions, or established organizations",
+      "Avoid generic programs that duplicate skills or experience I already have",
+      "Avoid programs that are primarily certificate-focused with little practical value"
+    ]
+  },
+  "priority_rules": "High = strong fit with my major, interests, skills, goals, and current university stage AND I am eligible AND the opportunity provides meaningful value such as research experience, internship experience, a strong project, competition achievement, funding, mentorship, networking, or career development AND the deadline is within about 3 weeks. Medium = decent fit or useful opportunity but with less impact, weaker alignment, or a deadline further away. Low = weak fit, probably not eligible, expensive relative to its value, far away, extremely time-consuming, duplicates experience I already have, or provides little value beyond a certificate. Do not prioritize an opportunity simply because it is prestigious; evaluate its actual value for my specific profile.",
+  "groups": [
+    "Competition",
+    "Math Competition",
+    "Computer Science",
+    "Scientific Research",
+    "Entrepreneurship",
+    "Internship",
+    "Exchange Program",
+    "College Guide",
+    "Volunteer",
+    "Virtual Program"
+  ]
+}
